@@ -1,0 +1,4 @@
+.env
+.venv/
+kredensial.json
+__pycache__/
