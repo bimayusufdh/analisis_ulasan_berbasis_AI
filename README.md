@@ -1,4 +1,4 @@
-# 🤖 Sistem Analisis Ulasan E-Commerce & Pelaporan Otomatis Berbasis AI
+# 🤖 Sistem Analisis Ulasan Pelanggan & Pelaporan Otomatis Berbasis AI
 
 Sistem otomasi *Data Pipeline Enterprise* berbasis **Python** untuk mengekstraksi, menyaring, dan menganalisis ulasan pelanggan secara *real-time* dari platform *e-commerce* (Shopee & TikTok Shop) atau Google Sheets. Hasil analisis sentimen dan kategori keluhan diproses menggunakan LLM (`gpt-5.4-mini` via Premzone API) dan langsung dicatat ke dashboard **Google Sheets** secara otomatis.
 
