@@ -43,8 +43,8 @@ ai_ecommerce_analyzer/
 # Langkah 1: Pengeklonan Repositori
 Buka terminal komputer Anda, lalu unduh repositori ini:
 
-git clone https://github.com/username-anda/ai-ecommerce-analyzer.git
-cd ai-ecommerce-analyzer
+git clone https://github.com/bimayusufdh/analisis_ulasan_berbasis_AI.git
+cd analisis_ulasan_berbasis_AI
 
 --
 
@@ -102,4 +102,4 @@ $Action = New-ScheduledTaskAction -Execute "D:\path\ke\proyek\.venv\Scripts\pyth
 $Trigger = New-ScheduledTaskTrigger -Daily -At 11:00PM
 Register-ScheduledTask -TaskName "QutbyAIReviewAutomation" -Action $Action -Trigger$Trigger -Description "Otomasi Analisis Review AI Harian"
 
-## Kontributor & Pengembang: Bima Yusuf Dharmahita – Gen AI Automation Specialist ##
+## Kontributor & Pengembang: Bima Yusuf Dharmahita ##
